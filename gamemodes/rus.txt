@@ -1,0 +1,9 @@
+./includes/Job/Trucker.pwn(407) : èäåíòèôèêàòîðó ïðèñâîåíî çíà÷åíèå, íî îí íå èñïîëüçóåòñÿ: "skilllevel"
+./includes/System/repfam.pwn(13) : èäåíòèôèêàòîðó ïðèñâîåíî çíà÷åíèå, íî îí íå èñïîëüçóåòñÿ: "iRank"
+./includes/sf-pro.pwn(2793) : èäåíòèôèêàòîð íå èñïîëüçóåòñÿ: "GunObjectIDs"
+./includes/sf-pro.pwn(2799) : èäåíòèôèêàòîð íå èñïîëüçóåòñÿ: "familylabel"
+./includes/sf-pro.pwn(2800) : èäåíòèôèêàòîð íå èñïîëüçóåòñÿ: "grouplabel"
+./includes/sf-pro.pwn(2816) : èäåíòèôèêàòîð íå èñïîëüçóåòñÿ: "lspro"
+./includes/sf-pro.pwn(2814) : èäåíòèôèêàòîð íå èñïîëüçóåòñÿ: "txtCarTrash"
+Pawn compiler 3.2.3664	 	 	Copyright (c) 1997-2016, ITB CompuPhase
+

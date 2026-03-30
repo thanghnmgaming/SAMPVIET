@@ -1,0 +1,36 @@
+C:\Users\Admin\Desktop\NVNRPHARDz\gamemodes\includes\sf-pro.pwn(13785) : ïðåäóïðåæäåíèå 208: ôóíêöèÿ ñ òèïîâûì ðåçóëüòàòîì èñïîëüçóåòñÿ ïåðåä îáúÿâëåíèåì, èíèöèèðîâàíà ïåðåîáðàáîòêà
+C:\Users\Admin\Desktop\NVNRPHARDz\gamemodes\includes\sf-pro.pwn(44893) : ïðåäóïðåæäåíèå 208: ôóíêöèÿ ñ òèïîâûì ðåçóëüòàòîì èñïîëüçóåòñÿ ïåðåä îáúÿâëåíèåì, èíèöèèðîâàíà ïåðåîáðàáîòêà
+C:\Users\Admin\Desktop\NVNRPHARDz\gamemodes\includes\sf-pro.pwn(10) : îøèáêà 017: íåîáúÿâëåííûé ñèìâîë "MAX_PLAYERS"
+C:\Users\Admin\Desktop\NVNRPHARDz\gamemodes\includes\sf-pro.pwn(10) : îøèáêà 010: íåâåðíàÿ ôóíêöèÿ èëè îáúÿâëåíèå
+C:\Users\Admin\Desktop\NVNRPHARDz\gamemodes\includes\sf-pro.pwn(1216) : îøèáêà 017: íåîáúÿâëåííûé ñèìâîë "MAX_PLAYER_NAME"
+C:\Users\Admin\Desktop\NVNRPHARDz\gamemodes\includes\sf-pro.pwn(1407) : îøèáêà 017: íåîáúÿâëåííûé ñèìâîë "MAX_PLAYER_NAME"
+C:\Users\Admin\Desktop\NVNRPHARDz\gamemodes\includes\sf-pro.pwn(1423) : îøèáêà 017: íåîáúÿâëåííûé ñèìâîë "MAX_PLAYER_NAME"
+C:\Users\Admin\Desktop\NVNRPHARDz\gamemodes\includes\sf-pro.pwn(1434) : îøèáêà 017: íåîáúÿâëåííûé ñèìâîë "MAX_PLAYER_NAME"
+C:\Users\Admin\Desktop\NVNRPHARDz\gamemodes\includes\sf-pro.pwn(1446) : îøèáêà 017: íåîáúÿâëåííûé ñèìâîë "MAX_PLAYER_NAME"
+C:\Users\Admin\Desktop\NVNRPHARDz\gamemodes\includes\sf-pro.pwn(1457) : îøèáêà 017: íåîáúÿâëåííûé ñèìâîë "MAX_PLAYER_NAME"
+C:\Users\Admin\Desktop\NVNRPHARDz\gamemodes\includes\sf-pro.pwn(1468) : îøèáêà 017: íåîáúÿâëåííûé ñèìâîë "MAX_PLAYER_NAME"
+C:\Users\Admin\Desktop\NVNRPHARDz\gamemodes\includes\sf-pro.pwn(1480) : îøèáêà 017: íåîáúÿâëåííûé ñèìâîë "MAX_PLAYER_NAME"
+C:\Users\Admin\Desktop\NVNRPHARDz\gamemodes\includes\sf-pro.pwn(1595) : îøèáêà 017: íåîáúÿâëåííûé ñèìâîë "MAX_PLAYER_NAME"
+C:\Users\Admin\Desktop\NVNRPHARDz\gamemodes\includes\sf-pro.pwn(1679) : îøèáêà 017: íåîáúÿâëåííûé ñèìâîë "MAX_PLAYER_NAME"
+C:\Users\Admin\Desktop\NVNRPHARDz\gamemodes\includes\sf-pro.pwn(1733) : îøèáêà 017: íåîáúÿâëåííûé ñèìâîë "MAX_PLAYER_NAME"
+C:\Users\Admin\Desktop\NVNRPHARDz\gamemodes\includes\sf-pro.pwn(1931) : îøèáêà 017: íåîáúÿâëåííûé ñèìâîë "MAX_PLAYER_NAME"
+C:\Users\Admin\Desktop\NVNRPHARDz\gamemodes\includes\sf-pro.pwn(2002) : îøèáêà 017: íåîáúÿâëåííûé ñèìâîë "MAX_PLAYER_NAME"
+C:\Users\Admin\Desktop\NVNRPHARDz\gamemodes\includes\sf-pro.pwn(2332) : îøèáêà 017: íåîáúÿâëåííûé ñèìâîë "MAX_PLAYER_NAME"
+C:\Users\Admin\Desktop\NVNRPHARDz\gamemodes\includes\sf-pro.pwn(2630) : îøèáêà 017: íåîáúÿâëåííûé ñèìâîë "MAX_PLAYER_NAME"
+C:\Users\Admin\Desktop\NVNRPHARDz\gamemodes\includes\sf-pro.pwn(2731) : îøèáêà 070: ïîääåðæêà ðàöèîíàëüíûõ ÷èñåë íå âêëþ÷åíà
+C:\Users\Admin\Desktop\NVNRPHARDz\gamemodes\includes\sf-pro.pwn(2788) : íåïðàâèëüíàÿ òàáóëÿöèÿ
+C:\Users\Admin\Desktop\NVNRPHARDz\gamemodes\includes\sf-pro.pwn(2795) : îøèáêà 017: íåîáúÿâëåííûé ñèìâîë "MAX_VEHICLES"
+C:\Users\Admin\Desktop\NVNRPHARDz\gamemodes\includes\sf-pro.pwn(2795) : îøèáêà 009: íåâåðíûé ðàçìåð ìàññèâà (îòðèöàòåëüíûé/íóëåâîé ðàçìåð èëè âûõîä çà ïðåäåëû ìàññèâà)
+C:\Users\Admin\Desktop\NVNRPHARDz\gamemodes\includes\sf-pro.pwn(2810) : îøèáêà 070: ïîääåðæêà ðàöèîíàëüíûõ ÷èñåë íå âêëþ÷åíà
+C:\Users\Admin\Desktop\NVNRPHARDz\gamemodes\includes\sf-pro.pwn(2946) : îøèáêà 070: ïîääåðæêà ðàöèîíàëüíûõ ÷èñåë íå âêëþ÷åíà
+C:\Users\Admin\Desktop\NVNRPHARDz\gamemodes\includes\sf-pro.pwn(2975) : îøèáêà 070: ïîääåðæêà ðàöèîíàëüíûõ ÷èñåë íå âêëþ÷åíà
+C:\Users\Admin\Desktop\NVNRPHARDz\gamemodes\includes\sf-pro.pwn(3024) : îøèáêà 017: íåîáúÿâëåííûé ñèìâîë "WEAPON_BRASSKNUCKLE"
+C:\Users\Admin\Desktop\NVNRPHARDz\gamemodes\includes\sf-pro.pwn(3034) : îøèáêà 010: íåâåðíàÿ ôóíêöèÿ èëè îáúÿâëåíèå
+C:\Users\Admin\Desktop\NVNRPHARDz\gamemodes\includes\sf-pro.pwn(3046) : îøèáêà 070: ïîääåðæêà ðàöèîíàëüíûõ ÷èñåë íå âêëþ÷åíà
+
+Êîìïèëÿöèÿ îñòàíîâëåíà.
+
+Pawn compiler 3.2.3664	 	 	Copyright (c) 1997-2016, ITB CompuPhase
+
+
+Îøèáîê:26.
